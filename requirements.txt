@@ -1,2 +1,2 @@
-pandas
-reflex
+reflex==0.8.18
+pandas>=2.2,<3
